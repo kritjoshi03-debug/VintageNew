@@ -1,0 +1,39 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="VintageNew.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>Vintage Key</title>
+    <link href="StyleSheet1.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header class="site-header">
+            <div class="container header-inner">
+                <a href="Home.aspx" class="logo">VK</a>
+                <nav class="nav">
+                    <a href="Home.aspx">Home</a>
+                    <a href="Browse.aspx">Browse</a>
+                    <a href="MysteryBox.aspx">Mystery Box</a>
+                    <a href="default.aspx" class="btn btn-ghost">Login</a>
+                    <a href="#" class="btn btn-ghost">Impact Reports</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <p>© Vintage Key (Nonprofit). Shop with Style, Give with Purpose.</p>
+                <p>Transparency: Monthly impact reports · 30-day easy returns.</p>
+            </div>
+        </footer>
+    </form>
+</body>
+</html>
